@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Contato</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <input class="theme-checkbox" type="checkbox" id="theme-toggle" aria-label="Alternar modo escuro">
+
+  <main class="page">
+    <div class="page-content">
+      <p class="eyebrow page-content__eyebrow">Contato</p>
+      <h1>Bem-vindo</h1>
+      <p>
+        Aguarde alguns segundos para abrir o formulario de contato.
+      </p>
+    </div>
+
+    <section class="contact" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+      <div class="contact__intro" aria-labelledby="contact-title">
+        <p class="eyebrow">Atendimento</p>
+        <h1 id="contact-title">Entre em contato</h1>
+        <p class="intro-text">
+          Envie sua mensagem e retornaremos o mais breve possivel.
+        </p>
+
+        <div class="contact-info" aria-label="Informacoes de contato">
+          <p>
+            <span>E-mail</span>
+            contato@empresa.com
+          </p>
+          <p>
+            <span>Telefone</span>
+            (11) 99999-9999
+          </p>
+          <p>
+            <span>Horario</span>
+            Segunda a sexta, 9h as 18h
+          </p>
+        </div>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="theme-row">
+          <label class="theme-toggle" for="theme-toggle">
+            <span class="theme-toggle__icon" aria-hidden="true"></span>
+            <span class="theme-toggle__light">Modo escuro</span>
+            <span class="theme-toggle__dark">Modo claro</span>
+          </label>
+        </div>
+
+        <div class="field">
+          <label for="name">Nome completo</label>
+          <input id="name" name="name" type="text" placeholder="Seu nome" required>
+        </div>
+
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="voce@email.com" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Telefone</label>
+          <input id="phone" name="phone" type="tel" placeholder="(00) 00000-0000">
+        </div>
+
+        <div class="field">
+          <label for="subject">Assunto</label>
+          <select id="subject" name="subject" required>
+            <option value="">Selecione uma opcao</option>
+            <option value="orcamento">Solicitar orcamento</option>
+            <option value="suporte">Suporte</option>
+            <option value="parceria">Parceria</option>
+            <option value="outro">Outro assunto</option>
+          </select>
+        </div>
+
+        <div class="field field--full">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="6" placeholder="Digite sua mensagem" required></textarea>
+        </div>
+
+        <div class="form-footer">
+          <p>Responderemos usando os dados informados no formulario.</p>
+          <button type="submit">Enviar mensagem</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
